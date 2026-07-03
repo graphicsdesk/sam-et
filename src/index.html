@@ -4,6 +4,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>{{ headline }}</title>
+    <meta name="description" content="{{ dek }}" />
+    <meta property="og:title" content="{{ headline }}" />
+    <meta property="og:description" content="{{ dek }}" />
+    <meta property="og:image" content="{{ cover_asset }}" />
+    <meta property="og:type" content="article" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{ headline }}" />
+    <meta name="twitter:description" content="{{ dek }}" />
+    <meta name="twitter:image" content="{{ cover_asset }}" />
     <link rel="stylesheet" href="./styles.scss" />
     <link
       rel="shortcut icon"
