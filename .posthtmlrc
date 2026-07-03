@@ -7,12 +7,299 @@
       "root": "./src/partials",
       "locals": {
         "top": [],
-        "body": [],
+        "body": [
+          {
+            "type": "text",
+            "value": "Toward the start of his junior year in September 2023, Sam Terblanche, a Columbia student majoring in sustainable development and economics, visited Mount Sinai Morningside Hospital with relatively unalarming symptoms, including a headache and chills."
+          },
+          {
+            "type": "text",
+            "value": "The hospital discharged him with a diagnosis of “acute viral syndrome,” some Tylenol, and a Zofran prescription for nausea. When he returned less than 24 hours later with worsening symptoms, he received the same diagnosis and was discharged again."
+          },
+          {
+            "type": "text",
+            "value": "Two days later, on Sept. 21, 2023, Terblanche <a href=\"https://www.columbiaspectator.com/news/2023/09/21/columbia-college-junior-samuel-terblanche-has-died\">died</a> in his Columbia dorm room; his cause of death was never precisely determined. He was 20 years old."
+          },
+          {
+            "type": "text",
+            "value": "Terblanche’s story sparked debates surrounding patient safety and diagnostic inaccuracy in emergency rooms, following an October 2025 <a href=\"https://www.nytimes.com/2025/10/05/well/sam-terblanche-virus-death-columbia.html\">New York Times article</a> about his death. In comment sections and social media forums, readers and healthcare professionals wondered: To what extent was Terblanche’s death preventable? Could Mount Sinai have done more to diagnose and treat him? Did they make errors in judgment?"
+          },
+          {
+            "type": "text",
+            "value": "In interviews with Spectator, medical experts provided broader context and clarity into the field of patient safety, particularly in emergency rooms, noting that both Terblanche’s age and potential condition made his diagnosis particularly difficult. The experts did not review Terblanche’s medical records and were not asked to assess the conduct of the clinicians involved in his care."
+          },
+          {
+            "type": "text",
+            "value": "But more than a year before these discussions began, Terblanche’s father, Villiers Terblanche, had decided to take action."
+          },
+          {
+            "type": "text",
+            "value": "Villiers Terblanche worked as a lawyer for over 30 years before pivoting to a career in patient safety and healthcare advocacy after his son’s death. He sued Mount Sinai and five of the physicians involved in Sam Terblanche’s treatment in August 2024 for medical malpractice, wrongful death, and improper alteration of patient records."
+          },
+          {
+            "type": "text",
+            "value": "“Despite presenting with worsening symptoms, defendants allegedly provided negligent and substandard care, including failure to properly diagnose and treat, performing contraindicated treatments, and failing to conduct medically indicated procedures,” the lawsuit reads."
+          },
+          {
+            "type": "text",
+            "value": "The case, which began its depositions in January 2025, is ongoing in the New York Supreme Court."
+          },
+          {
+            "type": "text",
+            "value": "Representatives for Mount Sinai did not respond to a request for comment."
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/YKMCKQPSQNF2DOYZHPJA4YMJPM.jpeg",
+              "caption": "",
+              "credit": "Villiers Terblanche"
+            }
+          },
+          {
+            "type": "text",
+            "value": "Villiers Terblanche told Spectator that his lawsuit is, in part, about the fight for patient safety, but also to draw increased attention to sepsis, the condition he believes his son died from."
+          },
+          {
+            "type": "text",
+            "value": "Sam Terblanche was accepted to Columbia as an early decision applicant in 2020 as part of the class of 2025. He concentrated in economics and had an interest in attending the Climate School. He was involved in sustainable development investment clubs and intramural sports leagues, and his father described him as well-known socially and politically interested."
+          },
+          {
+            "type": "text",
+            "value": "Sam Terblanche visited Mount Sinai’s emergency room for the first time on Sept. 17, 2023. Mount Sinai is a private hospital that is unaffiliated with Columbia and located on 114th Street, close to the University’s Morningside campus. He did not visit Columbia Health, the University’s student healthcare service. He returned on Sept. 18, 2023, less than 24 hours later, where he remained in the hospital for roughly five hours."
+          },
+          {
+            "type": "text",
+            "value": "“The idea that any self-respecting Columbia student would voluntarily present to an emergency department at 8 p.m. on a weekend night—something’s got to be off,” Villiers Terblanche said."
+          },
+          {
+            "type": "text",
+            "value": "Dr. Avtar Singh, a retired pulmonologist who practiced for roughly 40 years, said that when a patient returns to an emergency room with the same complaint, clinicians treat them as an entirely new patient rather than defaulting to a prior diagnosis."
+          },
+          {
+            "type": "text",
+            "value": "“You start all over again,” Singh said. “You may have some help from the previous workup, but it’s like a brand new patient. … You don’t want to miss something based on the fact that previously it was negative.”"
+          },
+          {
+            "type": "text",
+            "value": "He added that when a patient returns, clinicians should pay closer attention, and that any prior test results should be used as a baseline for comparison rather than as a reason to foreclose further investigation."
+          },
+          {
+            "type": "text",
+            "value": "“I cant believe i still just have a virus,” Sam Terblanche wrote in a text message to his friends after his second discharge, according to messages reviewed and published by The New York Times. “How anticlimatic. I really thought i was dying.”"
+          },
+          {
+            "type": "text",
+            "value": "Columbia College Dean Josef Sorett announced Terblanche’s death in an email to the University community on Sept. 21, 2023. The University also organized a memorial service later that month to honor him."
+          },
+          {
+            "type": "text",
+            "value": "“It turned out it was a pouring, rainy day and a big turnout—so much so that people had to stand, and we were really surprised by the sheer numbers of people who showed up,” Villiers Terblanche said. “And, with hindsight, it really helped us as a family deal with this at a time when we were really in shock.”"
+          },
+          {
+            "type": "text",
+            "value": "Terblanche met with Tracy Breen, Mount Sinai’s president and then-chief medical officer, “on or around” Sept. 27, 2023, according to the lawsuit. The hospital provided him with both of his son’s medical records. In this visit, Breen, who is not named in the lawsuit, informed Terblanche that Mount Sinai had conducted an internal review and supported its decision to discharge his son."
+          },
+          {
+            "type": "text",
+            "value": "“During Sam’s two encounters in the hospital, there was no time when we thought, even for a second, that he was in mortal danger,” Terblanche said."
+          },
+          {
+            "type": "text",
+            "value": "Singh said that younger patients can be deceptive to evaluate because their bodies are generally better at fighting off and localizing infection, which can make them appear more stable than they actually are. However, he noted that certain viruses can cause rapid deterioration even in young and healthy patients, sometimes within a matter of hours."
+          },
+          {
+            "type": "text",
+            "value": "On the night of Sam Terblanche’s second visit, his fever and heart rate triggered an automatic warning for sepsis, a condition that occurs when the body has an extreme and outsized reaction to an infection, often resulting in organ damage."
+          },
+          {
+            "type": "text",
+            "value": "Several medical studies have <a href=\"https://pubmed.ncbi.nlm.nih.gov/33894108/\">found</a> that sepsis is a challenging diagnosis for clinicians. The Centers for Disease Control and Prevention <a href=\"https://www.cdc.gov/sepsis/about/index.html\">report</a> that every year, at least 1.7 million adults in the United States develop sepsis, and at least 350,000 of those adults die from it."
+          },
+          {
+            "type": "text",
+            "value": "Dr. David Newman-Toker, a neurologist and diagnostic error researcher at Johns Hopkins University, said that part of what makes sepsis so difficult to catch is that it is not a single disease but a final common pathway for many types of infections, each presenting with different symptoms."
+          },
+          {
+            "type": "text",
+            "value": "Newman-Toker also said that while a patient returning to the emergency department the following day should be treated as a signal worth taking seriously, the second visit is where clinician responses tend to be most “variable.” He noted that a common rule of thumb in emergency medicine is that a third visit for the same complaint is typically when most clinicians will escalate care."
+          },
+          {
+            "type": "text",
+            "value": "New York state regulations require every hospital to have a sepsis care protocol, part of which includes an automatic warning. When a warning is triggered, the hospital must perform several tests, including a chest X-ray, and prescribe antibiotics to treat the sepsis."
+          },
+          {
+            "type": "text",
+            "value": "Aditya Banerjee, then a first-year resident, examined Sam Terblanche when he arrived at Mount Sinai, and is one of the five doctors named in the lawsuit. Samuel Agyare, a veteran physician who at the time held a full-time position at Mount Sinai, also examined Terblanche and is named in the lawsuit. Banerjee and Agyare did not respond to a request for comment."
+          },
+          {
+            "type": "text",
+            "value": "The New York Times reported that Banerjee dismissed the automatic warning with the guidance of Connor Welsh, then a third-year resident, who is named in the lawsuit but said in a deposition that he never interacted with Terblanche. Welsh did not respond to a request for comment."
+          },
+          {
+            "type": "text",
+            "value": "“In Sam’s case, when he triggered the electronic monitoring systems alone for sepsis in the emergency room, the Mount Sinai system automatically generates the request, the order for all the tests to be performed, and it also automatically orders the antibiotics,” Villiers Terblanche said. “In Sam’s case, that order was canceled within minutes after the order was placed.”"
+          },
+          {
+            "type": "text",
+            "value": "Newman-Toker said that experience and expertise are not the same thing, and that a clinician’s years of practice do not necessarily make them better at diagnosing a given disease. He noted that residents, who are still in training, can inadvertently mislead a more senior clinician by relaying an incomplete or inaccurate picture of a patient’s condition."
+          },
+          {
+            "type": "text",
+            "value": "“It is absolutely possible for oversight by somebody who is absolutely committed to the cause and knowledgeable and experienced to be totally hoodwinked by being given misinformation,” he said. “Had they been there, they would have known that. Had they gathered the data themselves, they would have known that.”"
+          },
+          {
+            "type": "text",
+            "value": "A March 2025 study <a href=\"https://qualitysafety.bmj.com/content/qhc/34/6/355.full.pdf\">authored</a> by Newman-Toker found that an estimated 900,000 Americans suffer “serious harm” from diagnostic errors. Terblanche believes that his son was one of them, and that proper diagnosis could have prevented his death."
+          },
+          {
+            "type": "text",
+            "value": "Newman-Toker said that the majority of diagnostic errors, in the emergency department and elsewhere, are what researchers call cognitive errors, meaning they stem from the reasoning process itself."
+          },
+          {
+            "type": "text",
+            "value": "“That’s all stuff that happens essentially between the clinician’s ears,” he said. The emergency department is particularly prone to cognitive errors, Newman-Toker added, because clinicians are working under significant production pressure, in loud and distracting environments, and are expected to evaluate every possible complaint across every possible disease, all at the earliest and most uncertain stage of a patient’s illness."
+          },
+          {
+            "type": "text",
+            "value": "He noted that while those environmental factors contribute to error, they are not the principal drivers in most cases. More often, he said, the issue is that a disease presents subtly rather than obviously, and the clinician either lacks the specific knowledge to recognize it or does not think to consider it at all, describing it as “If it’s out of sight, it’s out of mind.”"
+          },
+          {
+            "type": "text",
+            "value": "“You’re seeing people super early before the manifestations are as obvious, and you’re seeing people before they’ve been filtered out,” he said. “The full range of all the medical possibilities are there.”"
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/EOFEYQ2KRFAJNAVEVZMDQ2RWSY.jpeg",
+              "caption": "",
+              "credit": "Villiers Terblanche"
+            }
+          },
+          {
+            "type": "text",
+            "value": "Villiers Terblanche alleges that the hospital did not communicate to Sam that they were testing for sepsis."
+          },
+          {
+            "type": "text",
+            "value": "“We also know that the majority of test results came back outside of the normal range and came back with red flags and exclamation marks,” he said."
+          },
+          {
+            "type": "text",
+            "value": "The New York Times reported that during his second hospital visit, Sam Terblanche texted his parents that he had “tested normal on all blood stuff” after a discussion with resident Neil Makhijani, who began his discharge paperwork and is named in the lawsuit. Makhijani did not respond to a request for comment."
+          },
+          {
+            "type": "text",
+            "value": "Ultimately, Terblanche never received a sepsis diagnosis—before or after his death. Villiers Terblanche said that the New York City Office of Chief Medical Examiner, a city agency which performs autopsies, “concluded that under good pathological practice, they cannot call it sepsis as the mechanism of death because, strictly speaking, sepsis must be diagnosed while someone is alive.”"
+          },
+          {
+            "type": "text",
+            "value": "He stated that the office found four different kinds of bacteria in his son’s lungs that would “be consistent with sepsis and certainly a lot of organ failure signs, but we cannot tell whether the bacteria was there at the moment of death, and we have no way to reverse engineer.”"
+          },
+          {
+            "type": "text",
+            "value": "Sam Terblanche also never received a chest X-ray, limiting the ability to tell whether he had a lung infection prior to his death. He had been diagnosed with COVID-19 for the second time in August 2023, several weeks prior to his death. Ultimately, the cause was deemed “pulmonary hemorrhage of unknown etiology.”"
+          },
+          {
+            "type": "text",
+            "value": "“To go from walking yourself to the emergency room to dead with totally destroyed lungs with no tissue left, 48 hours later, I think is a fairly compelling picture of an aggressive immune response,” Villiers Terblanche said."
+          },
+          {
+            "type": "text",
+            "value": "Along with medical malpractice and wrongful death, Terblanche alleges that the fifth person named in the lawsuit, William Bonadio, clinical professor of emergency medicine, “recklessly accessed” and “altered” his son’s medical records on Sept. 22, 2023, and again on Sept. 28, 2023, falsely representing himself as the attending or senior emergency physician during Sam Terblanche’s treatment. Bonadio did not respond to a request for comment."
+          },
+          {
+            "type": "text",
+            "value": "“What happened with Sam—the entire journey of the patient, from coming in to the end, to the discharge, and then the cover-up or the alteration on the record when they found out what happened—it’s clear there is a systemic issue,” Villiers Terblanche said. “From the staffing level at the outset, to the diagnosis, to the alteration of the record in real time while he was on the floor because they’re cutting corners, to not running all the tests, to misreading the tests, to not telling him it’s sepsis, and then when they found out what happened, to altering the record further—if you look at that, that is a systemic failure.”"
+          },
+          {
+            "type": "text",
+            "value": "Newman-Toker said that automated sepsis alerts are “theoretically helpful” but have in practice been limited in their efficacy. He explained that the algorithms behind these alerts are not accurate enough to avoid high rates of false positives, which leads to a phenomenon called “alert fatigue,” where clinicians begin to tune out warnings because they fire too frequently without indicating an actual emergency."
+          },
+          {
+            "type": "text",
+            "value": "“The biggest takeaway is, it is in your own interest—it’s in your friends’, your family’s interest—to ask the questions and understand every test, and if you continue to feel lousy or they’re not hearing you, speak up,” Terblanche said."
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/MDQSV5PSQJCEXAQ43K3QSDJPDQ.png",
+              "caption": "",
+              "credit": "Villiers Terblanche"
+            }
+          },
+          {
+            "type": "text",
+            "value": "Mount Sinai has dealt with fines and low patient safety ratings since the COVID-19 pandemic. Although Mount Sinai<a href=\"https://www.hospitalsafetygrade.org/h/mount-sinai-morningside\"> received </a>a B in spring 2026 from the Leapfrog Group, an organization that provides hospital safety grades, it received a C in 2023, the year Sam Terblanche visited."
+          },
+          {
+            "type": "text",
+            "value": "A February 2022 Spectator <a href=\"https://www.columbiaspectator.com/city-news/2022/02/07/chronic-staffing-shortages-at-mount-sinai-are-affecting-nurses-ability-to-workand-their-wellbeing/\">article</a> reported that, following the COVID-19 pandemic, Mount Sinai Morningside hospital suffered from severe staffing shortages that one nurse described as “inhumane.” Politico <a href=\"https://www.politico.com/newsletters/weekly-new-york-health-care/2024/02/20/mount-sinai-racks-up-3m-in-understaffing-penalties-00142105\">reported</a> in February 2024 that Mount Sinai had been fined over $3 million in understaffing penalties since January 2023, which includes when Terblanche visited."
+          },
+          {
+            "type": "text",
+            "value": "Newman-Toker said that research has shown hospitals with higher discharge fractions—meaning those that send more patients home on a given day—tend to have higher rates of lethal diagnostic errors. He said it is not always clear whether that reflects production pressure on individual clinicians or a broader institutional culture, but that the correlation is significant."
+          },
+          {
+            "type": "text",
+            "value": "“Am I willing to accept more false positives or more false negatives?” he asked, describing the implicit calculation. “Am I more apt to take more risk and send more people home and make my administrators happy that we’re getting people out of the emergency department faster?”"
+          },
+          {
+            "type": "text",
+            "value": "Mount Sinai Morningside currently <a href=\"https://www.mountsinai.org/locations/morningside/about/stats\">employs</a> 840 nurses—the same number that Spectator reported in 2022—which the nurse alleged was inadequate to care for the number of patients Mount Sinai receives."
+          },
+          {
+            "type": "text",
+            "value": "“Overwhelmingly, the discussion is an acknowledgement of, ‘We are not as safe as we can be, and we have a systemic issue. We have a cultural issue. How can we make it better?’” Villiers Terblanche said."
+          },
+          {
+            "type": "text",
+            "value": "In the two years since Sam Terblanche first visited Mount Sinai, as his father fights to advance patient safety and sepsis awareness, Columbia has also worked to honor his memory. The University launched the Sam Terblanche Mentoring Program in fall 2025, pairing younger students in the sustainable development program with upperclassmen. Terblanche was vice president of the Student Union for Sustainable Development, and he had pushed for more mentorship within the program."
+          },
+          {
+            "type": "text",
+            "value": "“We’re really hoping to honor the passion and the ideas that Sam brought into SUSD about peer mentoring, and to go forward with this as a resource for our younger students to really help them get a good grounding in the program and in their interests in sustainable development,” Dylan Dettloff, CC ’26, former president and senior advisor of SUSD, told Spectator."
+          },
+          {
+            "type": "text",
+            "value": "Meanwhile, his father’s lawsuit continues forward."
+          },
+          {
+            "type": "text",
+            "value": "“Medical mistakes happen because of systemic issues and cultural issues, not because of individual frontline error,” Villiers Terblanche said. “It’s a broken system. It’s a broken culture. It puts the people in the front line in impossible or difficult positions, and mistakes happen.”"
+          },
+          {
+            "type": "text",
+            "value": "<i>Information about Columbia’s Counseling and Psychological Services can be found </i><a href=\"https://www.health.columbia.edu/content/individual-counseling\"><i>here</i></a><i>, and about Barnard’s Rosemary Furman Counseling Center </i><a href=\"https://barnard.edu/health-wellness/student-counseling\"><i>here</i></a><i>. Students on- and off-campus may contact the CPS clinician-on-call, available 24/7, at (212) 854-2878. A full list of Columbia’s health and well-being resources can be found </i><a href=\"https://wellbeing.columbia.edu/resources?category=4\"><i>here</i></a><i>.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<i>University News Editor Emily Pickering can be contacted at </i><a href=\"mailto:emily.pickering@columbiaspectator.com\"><i>emily.pickering@columbiaspectator.com</i></a><i>. Follow her on X </i><a href=\"https://x.com/emilypckk\"><i>@emilypckk</i></a><i>.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<i>Senior Staff Writer Ria Vasishtha can be contacted at </i><a href=\"mailto:ria.vasishtha@columbiaspectator.com\"><i>ria.vasishtha@columbiaspectator.com</i></a><i>. Follow Spectator on X </i><a href=\"https://twitter.com/columbiaspec?lang=en\"><i>@ColumbiaSpec</i></a><i>.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<b><i>Want to keep up with breaking news? Subscribe to our </i></b><a href=\"https://columbiaspectator.us4.list-manage.com/subscribe?u=a3d2eeb1ae5560ca04f82f042&id=e51c51d62d\"><b><i>email newsletter </i></b></a><b><i>and like Spectator on </i></b><a href=\"https://www.facebook.com/columbiaspectator\"><b><i>Facebook</i></b></a><b><i>. </i></b>"
+          }
+        ],
+        "headline": "‘A fight for patient safety’: How the death of Columbia student Sam Terblanche became a call for greater healthcare accountability",
+        "dek": "After the city submitted a land use application on Feb. 13, avoiding the public’s input, community members urged the City Council to remove it—and they did.",
+        "date": "July 3, 2026",
+        "byline": "By <a href=\"https://www.columbiaspectator.com/contributors/emily-pickering/\">Emily Pickering</a>, <a href=\"https://www.columbiaspectator.com/contributors/ria-vasishtha/\">Ria Vasishtha</a>",
+        "byline2": "",
+        "cover_asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/MSSPJS43RRA23PWCS3KKVFVFXE.jpeg",
+        "cover_caption": "Villiers Terblanche / Photo Contributor",
         "USE_NEWS_NAV": true,
         "USE_EYE_NAV": false,
-        "USE_COVER_HED": false,
+        "USE_COVER_HED": true,
         "IS_EMBED": false,
-        "DOC_URL": null
+        "DOC_URL": "https://docs.google.com/document/d/1E_DCnVYBo5dfEPB_95ty_OQqE4w2nw91XOZDGBSSNTI/edit?usp=sharing"
       }
     }
   }
